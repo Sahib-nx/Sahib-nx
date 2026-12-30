@@ -188,8 +188,8 @@ A couple of hands-on hardware projects where code meets circuits:
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/Sahib-nx/lumen/pull/2) in [Sahib-nx/lumen](https://github.com/Sahib-nx/lumen)
-2. 💪 Opened PR [#2](https://github.com/Sahib-nx/lumen/pull/2) in [Sahib-nx/lumen](https://github.com/Sahib-nx/lumen)
+1. 💪 Opened PR [#1](https://github.com/Sahib-nx/Iqra/pull/1) in [Sahib-nx/Iqra](https://github.com/Sahib-nx/Iqra)
+2. 🎉 Merged PR [#2](https://github.com/Sahib-nx/lumen/pull/2) in [Sahib-nx/lumen](https://github.com/Sahib-nx/lumen)
 <!--END_SECTION:activity-->
 
 <br/>
